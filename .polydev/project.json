@@ -1,0 +1,9 @@
+{
+  "name": "MrMarketplace",
+  "templateId": "empty",
+  "agent": {
+    "profile": "light",
+    "planApproval": true,
+    "askUser": true
+  }
+}
